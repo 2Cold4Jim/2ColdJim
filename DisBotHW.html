@@ -61,6 +61,22 @@
 		transition: 0.35s;
 		transition-delay:0.25s;
 }
+table.trouble {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: calc(7px + 0.5vw);
+	color: white;
+}
+table.trouble th, table.trouble td {
+	border: 1px solid lightgray;
+	padding: 5px;
+	text-align: left;
+	vertical-align: top;
+}
+table.trouble th {
+	background-color: #2c4452;
+}
+}
 
 
 
@@ -177,6 +193,46 @@
 		You can check them out
 		<a href="https://github.com/2Cold4Jim/Openai-Discord-Bot-Script" target="_blank" rel="noopener noreferrer">here:</a>
 		</p>
+
+		<!-- TROUBLESHOOTING -->
+			<p class="heading">Troubleshooting</p>
+			<table class="trouble">
+				<tr>
+					<th>Problem</th>
+					<th>Likely cause</th>
+					<th>Fix</th>
+				</tr>
+				<tr>
+					<td>Bot shows as offline in your server</td>
+					<td>The script is not running</td>
+					<td>Run <strong>node index.js</strong> in the terminal from the project folder</td>
+				</tr>
+				<tr>
+					<td>"node" is not recognized</td>
+					<td>Node.js is not installed, or the terminal was open during the install</td>
+					<td>Install Node.js, restart Visual Studio Code, then run <strong>node --version</strong></td>
+				</tr>
+				<tr>
+					<td>Cannot find module 'discord.js'</td>
+					<td>The library is not installed in this folder</td>
+					<td>Run <strong>npm install discord.js</strong> from the project folder</td>
+				</tr>
+				<tr>
+					<td>Bot cannot log in (invalid token)</td>
+					<td>The token was copied wrongly or has been reset</td>
+					<td>Reset the token in the Bot section and paste the new one</td>
+				</tr>
+				<tr>
+					<td>Bot is not in the server after using the link</td>
+					<td>The bot scope was not ticked when generating the URL</td>
+					<td>Regenerate the URL in OAuth2, URL Generator with <strong>bot</strong> selected</td>
+				</tr>
+				<tr>
+					<td>Token was shared by accident</td>
+					<td>The token leaked</td>
+					<td>Reset it in the Bot section straight away</td>
+				</tr>
+			</table>
 
 
 </div>
