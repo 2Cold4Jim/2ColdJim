@@ -1,97 +1,52 @@
-
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-	<link rel="shortcut icon" type="image/x-icon" href="logo_fav.ico" />
-	<title>Projects</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<style>
-
-		body {
-			display: flex;
-			flex-direction: column;
-			align-items: center;
-			justify-content: center;
-			background-image: url('backgifM.gif');
-			background-color: #282926;
-			background-size: cover;
-			background-repeat:no-repeat;
-			padding:0;
-			margin:0;
-		}
-
-        .button {
-            background-color: #282926 border: none;
-            padding: 15px 32px;
-            text-align: center;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 10px;
-            cursor: pointer;
-            transition: transform 0.2s;
-            font-size: 40px;
-        }
-
-			.button:hover {
-				transform: translate(5px, -5px);
-				text-decoration: underline;
-			}
-
-			.HomeMenu {
-					display: flex;
-					margin-left: 40%;
-					transition: 0.15s;
-					text-decoration: none;
-					font-size: 40px;
-					color: white;
-					border-radius: 7px 7px 7px 7px;
-			}
-
-					.HomeMenu:hover {
-							transform: translate(-5px, 0px);
-							text-decoration: underline;
-					}
-					.Home {
-							flex:1;
-							background-color: #7C9695;
-			}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <link rel="icon" href="logo_fav.ico">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
-	<h2 style="text-align:center;text-decoration: underline;font-family:tahoma;font-weight: bold;font-size:55px;color:white;">My Projects</h2>
-<HomeMenu class="HomeMenu" onclick="location.href='index.html'" id="Home"><strong>\\\</strong></HomeMenu>
-	<div class="textbox">
-		<pre style="text-align:center;font-size:calc(12px + 1vw);color:white;">
-Current Projects/Past Projects
-    </pre>
-	<pre style="text-align:center;font-size:calc(10px + 0.8vw);color:white;">
-F = Finsihed, R = Work in progress
-    </pre>
-	</div>
-	<br>
-	<button class="button">
-	 <a onclick="location.href='ObidHW.html'" target="_blank" rel="noopener noreferrer" style="color:black" >
-		Local Obsidian Self-Hosting Notes [R]</a>
-	</button>
-	<button class="button">
-	 <a onclick="location.href='DisBot.html'" target="_blank" rel="noopener noreferrer" style="color:black" >
-		GPT-3 Discord Bot [F]</a>
-	</button>
-	<button class="button">
-		<a onclick="location.href='VRDM.html'" target="_blank" rel="noopener noreferrer" style="color:black" >
-		 VRoid Models [F]</a>
-	 </button>
-	 <button class="button">
- 		<a onclick="location.href=' '" target="_blank" rel="noopener noreferrer" style="color:black" >
- 		 Rattletrap [R]</a>
- 	 </button>
-	 <p style="text-align:center;color:white;">You can find my youtube channel <a href="https://www.youtube.com/channel/UCM94eFVZfJfRwPIMlhUl94w" target="_blank" rel="noopener noreferrer">here.</a>
- 		 And support me <a href="support.html">here.</a></p>
-		 	<br>
-				<br>	<br>	<br>
-</body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="index.html">2cold4u<span>.me</span></a>
+    <div class="links">
+      <a href="Page_About.html">/about</a>
+      <a href="Page_Projects.html" class="on">/projects</a>
+      <a href="Page_Contact.html">/contact</a>
+    </div>
+  </nav>
 
+  <main>
+    <p class="prompt">~/jim $ ls projects/</p>
+    <h1>My projects</h1>
+    <p class="lead">Current and past projects. <span class="tag">done</span> = finished, <span class="tag wip">wip</span> = work in progress.</p>
+
+    <div class="list">
+      <a class="row" href="ObidHW.html">
+        <span>Local Obsidian self-hosting notes<small>Private note sync with CouchDB and Tailscale.</small></span>
+        <span class="tag wip">wip</span>
+      </a>
+      <a class="row" href="DisBot.html">
+        <span>GPT-3 Discord bot<small>Code and video for adding GPT-3 to a Discord bot.</small></span>
+        <span class="tag">done</span>
+      </a>
+      <a class="row" href="VRDM.html">
+        <span>VRoid models<small>Outfits and gear I sell for VRoid avatars.</small></span>
+        <span class="tag">done</span>
+      </a>
+      <div class="row">
+        <span>Rattletrap<small>Coming soon.</small></span>
+        <span class="tag wip">wip</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Jim</span>
+    <a href="support.html">support me</a>
+  </footer>
+</div>
+</body>
 </html>

@@ -1,76 +1,40 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-	<link rel="shortcut icon" type="image/x-icon" href="logo_fav.ico" />
-	<title>About</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<style>
-
-		body {
-			display: flex;
-			flex-direction: column;
-			align-items: center;
-			justify-content: center;
-			background-image: url('backgifM.gif');
-			background-color: #282926;
-			background-size: cover;
-			 min-height: 650px;
-			background-repeat:no-repeat;
-			padding:0;
-			margin:0;
-		}
-
-		.textbox {
-			margin: auto;
-			padding: 10px;
-			word-wrap: break-word;
-			background-color: #3e5d6f;
-			border: 5px solid lightgray;
-			border-radius: 5px 5px 5px 5px;
-		}
-
-		.HomeMenu {
-				display: flex;
-				margin-left: 40%;
-				width: 10%;
-				height: 10%;
-				transition: 0.15s;
-				text-decoration: none;
-				font-size: 40px;
-				color: white;
-				border-radius: 7px 7px 7px 7px;
-		}
-
-				.HomeMenu:hover {
-						transform: translate(-5px, 0px);
-						text-decoration: underline;
-				}
-
-		.Home {
-				flex:1;
-				background-color: #7C9695;
-		}
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <link rel="icon" href="logo_fav.ico">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="index.html">2cold4u<span>.me</span></a>
+    <div class="links">
+      <a href="Page_About.html" class="on">/about</a>
+      <a href="Page_Projects.html">/projects</a>
+      <a href="Page_Contact.html">/contact</a>
+    </div>
+  </nav>
 
-<h2 style="text-align:center;text-decoration: underline;font-family:tahoma;font-weight: bold;font-size:55px;color:white;">About me</h2>
-<HomeMenu class="HomeMenu" onclick="location.href='index.html'" id="Home"><strong>\\\</strong></HomeMenu>
-<div class="textbox">
-	<p style="text-align:center;font-size:calc(8px + 0.8vw);color:white;">
-Welcome to my small humble website.
- </p>
-<p style="text-align:center;font-size:calc(8px + 0.8vw);color:white;">
-Usually go by Jim online, and I enjoy very light programming and video editing.
- </p>
-<p style="text-align:center;font-size:calc(8px + 0.8vw);color:white;">
-I want to create projects that can help others out.
- </p>
-<p style="text-align:center;font-size:calc(8px + 0.8vw);color:white;">
-Hopefully, this website was useful in whatever you were looking for.
-   </p>
+  <main>
+    <p class="prompt">~/jim $ cat about.txt</p>
+    <h1>About me</h1>
+    <p>Welcome to my small humble website.</p>
+    <p>I usually go by Jim online, and I enjoy very light programming and video editing.</p>
+    <p>I want to create projects that can help others out.</p>
+    <p>Hopefully, this website was useful in whatever you were looking for.</p>
+    <div class="btns">
+      <a class="btn" href="Page_Projects.html">[ see projects ]</a>
+      <a class="btn" href="https://www.youtube.com/channel/UCM94eFVZfJfRwPIMlhUl94w" target="_blank" rel="noopener noreferrer">youtube ↗</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Jim</span>
+    <a href="support.html">support me</a>
+  </footer>
 </div>
-<p style="text-align:center;color:white;">You can find my youtube channel <a href="https://www.youtube.com/channel/UCM94eFVZfJfRwPIMlhUl94w" target="_blank" rel="noopener noreferrer">here.</a></p>
 </body>
 </html>

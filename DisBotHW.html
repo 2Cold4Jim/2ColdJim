@@ -1,242 +1,81 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-	<link rel="shortcut icon" type="image/x-icon" href="logo_fav.ico" />
-	<title>Setting Up Discord Bot</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<style>
-
-	body {
-	    margin: 0;
-	    padding: 0;
-	    background-image: url('backgifM.gif');
-	    background-color: #282926;        /* fallback color */
-	    background-size: cover;            /* fill viewport, maintain aspect ratio */
-	    background-repeat: no-repeat;
-	    background-position: center center;/* center image horizontally & vertically */
-	    background-attachment: fixed;      /* keeps background stationary on scroll */
-	    min-height: 100vh;                 /* ensures body is at least full viewport height */
-	}
-
-		.textbox {
-			margin: auto;
-			padding: 10px;
-			word-wrap: break-word;
-			background-color: #3e5d6f;
-			border: 5px solid lightgray;
-			border-radius: 5px 5px 5px 5px;
-			max-width: 650px;
-		}
-
-		.homeb{
-			display: flex;
-			align-items: center;
-			width: 10%;
-			height: 10%;
-			margin-left: 60%;
-		}
-		.homec{
-			flex:1;
-			transition: 0.15s;
-			text-decoration: none;
-			font-size: 40px;
-			color: white;
-			border-radius: 10px 10px 10px 10px;
-		}
-		.homec:first{
-
-		}
-		.homec:hover {
-			transform: translate(-5px, 0px);
-			text-decoration: underline;
-		}
-		.center {
-			display: block;
-  	margin-left: auto;
-  	margin-right: auto;
-	}
-	.center:hover {
-		transform:scale(2.5);
-		transition: 0.35s;
-		transition-delay:0.25s;
-}
-table.trouble {
-	width: 100%;
-	border-collapse: collapse;
-	font-size: calc(7px + 0.5vw);
-	color: white;
-}
-table.trouble th, table.trouble td {
-	border: 1px solid lightgray;
-	padding: 5px;
-	text-align: left;
-	vertical-align: top;
-}
-table.trouble th {
-	background-color: #2c4452;
-}
-}
-
-
-
-	</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setting Up Discord Bot</title>
+  <link rel="icon" href="logo_fav.ico">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="index.html">2cold4u<span>.me</span></a>
+    <div class="links">
+      <a href="Page_About.html">/about</a>
+      <a href="Page_Projects.html" class="on">/projects</a>
+      <a href="Page_Contact.html">/contact</a>
+    </div>
+  </nav>
 
-<h2 style="text-align:center;text-decoration: underline;font-family:tahoma;font-weight: bold;font-size:55px;color:white;">How to set up Discord Bot</h2>
-<div class="homeb">
-	<div class="homec">
-    <a onclick="location.href='javascript:history.back()'" id="Back"><strong>Back</strong></a>
-  </div>
-  <div class="homec">
-    <a onclick="location.href='index.html'" id="Home"><strong>\\\</strong></a>
-  </div>
+  <main>
+    <a class="back" href="DisBot.html">← back to discord bot</a>
+    <p class="prompt">~/jim/projects/discord-bot $ cat setup.md</p>
+    <h1>How to set up a Discord bot</h1>
+    <p>Follow this step-by-step guide to set up your Discord bot. Tap any image to open it full size.</p>
+
+    <h2>1. Create the bot</h2>
+    <p>Log in to the <a href="https://discord.com/developers/" target="_blank" rel="noopener noreferrer">Discord developer page</a> with your Discord account and go to Applications.</p>
+    <figure><a href="imgs/D1.webp"><img src="imgs/D1.webp" alt="Discord developer portal, Applications page"></a></figure>
+    <p>Click New Application, give your bot a name and create it.</p>
+    <figure><a href="imgs/D2.webp"><img src="imgs/D2.webp" alt="New application dialog"></a></figure>
+    <p>In General Information you can give your bot a profile image, a description and other details. Next, find the bot's token: go to the Bot section under Settings. There should be a Reset Token button if you don't already have your token.</p>
+    <figure><a href="imgs/D3.webp"><img src="imgs/D3.webp" alt="Bot section with the Reset Token button"></a></figure>
+    <p>Press Reset Token and it will give you your new token.</p>
+    <figure><a href="imgs/D4.webp"><img src="imgs/D4.webp" alt="The new bot token"></a></figure>
+    <p>Copy it and keep it somewhere private on your device. I usually paste it into a new text file.</p>
+
+    <h2>2. Add it to your server</h2>
+    <p>While you're still in the developer portal, go to OAuth2 under Settings and select URL Generator.</p>
+    <figure><a href="imgs/D5.webp"><img src="imgs/D5.webp" alt="OAuth2 URL Generator"></a></figure>
+    <p>Select <strong>bot</strong> as the scope.</p>
+    <figure><a href="imgs/D6.webp"><img src="imgs/D6.webp" alt="Bot scope selected"></a></figure>
+    <p>Then select the permissions you want to give the bot, and open the generated URL in your browser to invite the bot to your server. (The token is expired, don't waste your time 😉)</p>
+    <figure><a href="imgs/D7.webp"><img src="imgs/D7.webp" alt="Bot permissions and generated URL"></a></figure>
+
+    <h2>3. Set up the code</h2>
+    <p>To write code for the bot you need <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">Visual Studio Code</a> and <a href="https://nodejs.org/en" target="_blank" rel="noopener noreferrer">Node.js</a>. All the install options can stay at their defaults.</p>
+    <p>Create a folder on your desktop for the bot's files, start Visual Studio Code and open that folder.</p>
+    <figure><a href="imgs/D8.webp"><img src="imgs/D8.webp" alt="Opening the folder in Visual Studio Code"></a></figure>
+    <p>Open the terminal with View → Terminal.</p>
+    <figure><a href="imgs/D9.webp"><img src="imgs/D9.webp" alt="Opening the terminal"></a></figure>
+    <p>Paste this into the terminal. You can press Enter to keep the default for each item:</p>
+    <pre>npm init</pre>
+    <p>Then install discord.js:</p>
+    <pre>npm init install
+npm install discord.js</pre>
+    <p>Now create a file called <code>index.js</code> in the folder. (.js files contain JavaScript code.) You can write it in Visual Studio Code or another editor. Whenever you want the bot to run, paste this into the terminal:</p>
+    <pre>node index.js</pre>
+    <p>I won't give you an outline of what to write, but you can use some of the public code I've made for Discord bots on <a href="https://github.com/2Cold4Jim/Openai-Discord-Bot-Script" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+
+    <h2>Troubleshooting</h2>
+    <div class="table">
+      <table>
+        <tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr>
+        <tr><td>Bot shows as offline in your server</td><td>The script is not running</td><td>Run <code>node index.js</code> in the terminal from the project folder</td></tr>
+        <tr><td>"node" is not recognized</td><td>Node.js is not installed, or the terminal was open during the install</td><td>Install Node.js, restart Visual Studio Code, then run <code>node --version</code></td></tr>
+        <tr><td>Cannot find module 'discord.js'</td><td>The library is not installed in this folder</td><td>Run <code>npm install discord.js</code> from the project folder</td></tr>
+        <tr><td>Bot cannot log in (invalid token)</td><td>The token was copied wrongly or has been reset</td><td>Reset the token in the Bot section and paste the new one</td></tr>
+        <tr><td>Bot is not in the server after using the link</td><td>The bot scope was not ticked when generating the URL</td><td>Regenerate the URL in OAuth2 → URL Generator with <strong>bot</strong> selected</td></tr>
+        <tr><td>Token was shared by accident</td><td>The token leaked</td><td>Reset it in the Bot section straight away</td></tr>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Jim</span>
+    <a href="https://www.youtube.com/channel/UCM94eFVZfJfRwPIMlhUl94w" target="_blank" rel="noopener noreferrer">youtube ↗</a>
+  </footer>
 </div>
-<br>
-<br>
-		<div class="textbox">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		To set up your Discord bot follow this step-by-step guide:
-	  </p>
-		<p class="demo-1" style="text-align:center; font-weight: bold; font-size:calc(8px + 0.8vw);color:white;">
-			Hover over the image to enlarge if needed
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Login into the discord developer page with your discord account
-		<a href="https://discord.com/developers/" target="_blank" rel="noopener noreferrer">here.</a>
-		Go to application
-		</p>
-		<img src="./imgs/D1.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		And then click on New application
-		Give your discord bot a name and create
-		</p>
-		<img src="./imgs/D2.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Now in the General Information, you can give your bot a profile image
-		Description and other identifying factors.
-		Now we need to find the bot's token, so go to the Bot section under settings
-		And there should be a Token reset button if you don’t already have your token
-		</p>
-		<img src="./imgs/D3.webp" class="center" STYLE="width:calc(60px + 18vw);; height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Press the reset token button
-		And it will give you your new token
-		</p>
-		<img src="./imgs/D4.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Copy this and put it somewhere not public on your device
-		I create a new text file and paste it there usually
-		Now before we start writing code for our Bot, let's add it to our server while we are still
-		In the developer portal, head to the OAuth2 section under the settings and select URL Generator.
-		</p>
-		<img src="./imgs/D5.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Select bot as our scope
-		</p>
-		<img src="./imgs/D6.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		And then select the permissions you want the bot to be given.
-		And copy the generated URL into your browser to invite the bot to your server.
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		(The token is expired, don't waste your time &#128521;)
-		</p>
-		<img src="./imgs/D7.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		And now the bot is in your server, now let's set up how the bot operates
-		To write code for our Discord bot we need to install Visual Studio Code and Discord.js.
-		Go <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">here.</a>
-		to install visual studio. All parameters can be left at their default values during installation.
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Also make sure to install node.js so we can run the scripts during setup.
-		Go <a href="https://nodejs.org/en" target="_blank" rel="noopener noreferrer">here.</a>
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Once visual studio is installed we want to create a folder on our desktop to store our Discord bots files.
-		Once those folders are created start the visual studio, and open the folder.
-		</p>
-		<img src="./imgs/D8.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Then open up the terminal by going to
-		View - Terminal.
-		</p>
-		<img src="./imgs/D9.webp" class="center" STYLE="width:calc(60px + 18vw); height: auto;">
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Once the Terminal is open paste this code into the terminal
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:#28b463;">
-		<strong>npm init</strong>
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		You can leave the default values and just press Enter for each item.
-		Now let's install the package.json and discord.js
-		paste this code into the terminal:
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:#28b463;">
-		<strong>npm init install</strong></p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:#28b463;">
-		<strong>npm install discord.js</strong></p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		Now that everything is installed, now is time to start writing our code.
-		Create a file called index.js inside the folder.
-		(.js files are files that contain JavaScript code for execution)
-		You can use visual studio to write code or use other alternatives like Atom.
-		Whenever you want to run the code for your bot to work, just paste this into the terminal:
-		node index.js
-		</p>
-		<p class="demo-1" style="text-align:center;font-size:calc(8px + 0.6vw);color:white;">
-		I won’t give you an outline of what code you can write for your bot.
-		But you want to use some of the public code I’ve created for discord bots
-		You can check them out
-		<a href="https://github.com/2Cold4Jim/Openai-Discord-Bot-Script" target="_blank" rel="noopener noreferrer">here:</a>
-		</p>
-
-		<!-- TROUBLESHOOTING -->
-			<p class="heading">Troubleshooting</p>
-			<table class="trouble">
-				<tr>
-					<th>Problem</th>
-					<th>Likely cause</th>
-					<th>Fix</th>
-				</tr>
-				<tr>
-					<td>Bot shows as offline in your server</td>
-					<td>The script is not running</td>
-					<td>Run <strong>node index.js</strong> in the terminal from the project folder</td>
-				</tr>
-				<tr>
-					<td>"node" is not recognized</td>
-					<td>Node.js is not installed, or the terminal was open during the install</td>
-					<td>Install Node.js, restart Visual Studio Code, then run <strong>node --version</strong></td>
-				</tr>
-				<tr>
-					<td>Cannot find module 'discord.js'</td>
-					<td>The library is not installed in this folder</td>
-					<td>Run <strong>npm install discord.js</strong> from the project folder</td>
-				</tr>
-				<tr>
-					<td>Bot cannot log in (invalid token)</td>
-					<td>The token was copied wrongly or has been reset</td>
-					<td>Reset the token in the Bot section and paste the new one</td>
-				</tr>
-				<tr>
-					<td>Bot is not in the server after using the link</td>
-					<td>The bot scope was not ticked when generating the URL</td>
-					<td>Regenerate the URL in OAuth2, URL Generator with <strong>bot</strong> selected</td>
-				</tr>
-				<tr>
-					<td>Token was shared by accident</td>
-					<td>The token leaked</td>
-					<td>Reset it in the Bot section straight away</td>
-				</tr>
-			</table>
-
-
-</div>
-<br>
-<p style="text-align:center;color:white;">You can find my youtube channel <a href="https://www.youtube.com/channel/UCM94eFVZfJfRwPIMlhUl94w" target="_blank" rel="noopener noreferrer">here.</a></p>
 </body>
 </html>
